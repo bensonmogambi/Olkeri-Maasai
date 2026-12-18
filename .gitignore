@@ -1,0 +1,4 @@
+# Admin password: never upload
+data/admin.json
+*.tmp
+node_modules/
